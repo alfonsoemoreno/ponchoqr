@@ -40,3 +40,100 @@
 .read-the-docs {
   color: #888;
 }
+
+.container {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 2rem;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.07);
+}
+.input-url {
+  width: 100%;
+  padding: 0.7em;
+  margin-bottom: 1em;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1em;
+}
+.btn-generate,
+.btn-download {
+  background: #646cff;
+  color: #fff;
+  border: none;
+  padding: 0.7em 1.5em;
+  border-radius: 6px;
+  font-size: 1em;
+  cursor: pointer;
+  margin: 0.5em 0.2em;
+  transition: background 0.2s;
+}
+.btn-generate:hover,
+.btn-download:hover {
+  background: #535bf2;
+}
+.qr-section {
+  margin-top: 2em;
+}
+
+.qr-section .qr-year {
+  font-size: 70%;
+  display: block;
+  margin-top: 0.5em;
+  color: #888;
+}
+
+.card-visual {
+  position: relative;
+  width: 300px;
+  min-height: 420px;
+  margin: 32px auto 0 auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.07);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0;
+}
+.artist-top {
+  width: 100%;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.1em;
+  padding-top: 12px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.year-center {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 0.8em;
+  color: #888;
+  transform: translateY(-60%);
+  pointer-events: none;
+}
+.qr-box {
+  margin: 60px auto 60px auto;
+  z-index: 1;
+}
+.song-bottom {
+  width: 100%;
+  text-align: center;
+  font-size: 1em;
+  padding-bottom: 12px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+.card-visual .btn-download {
+  position: relative;
+  margin-top: 16px;
+  z-index: 2;
+}
